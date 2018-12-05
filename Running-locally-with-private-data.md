@@ -1,18 +1,9 @@
 To run iMuSE and iMuSE-server locally using docker:
 
-### Cloning the iMuSE repository
-TODO: create a single repository with `mutation-signature-explorer` and `mutation-signature-explorer-server` as gitsubmodules and the docker-compose file already inside.
-```
-git clone the-todo-repository
-git submodule stuff here...
-```
-
-
 ### The data directory
 Create a directory on your computer called `obj`. 
 This is where iMuSE-server will look for data.
 Run `pwd` in this directory and make note of the absolute path.
-
 
 ### The docker-compose file
 Update the `docker-compose.yml` file.
