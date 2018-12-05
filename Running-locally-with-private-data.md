@@ -1,13 +1,19 @@
 To run iMuSE and iMuSE-server locally using docker:
 
+
 ### The data directory
 Create a directory on your computer called `obj`. 
 This is where iMuSE-server will look for data.
 Run `pwd` in this directory and make note of the absolute path.
 
 ### The docker-compose file
-Update the `docker-compose.yml` file.
-Change the backend -> volumes path to the absolute path of your `obj` directory.
+Download the docker-compose file located [here](https://gist.github.com/keller-mark/fa0b7c892d7b56438a175dbd999bdfb4) using the following command:
+```
+wget -O docker-compose.yml https://gist.githubusercontent.com/keller-mark/fa0b7c892d7b56438a175dbd999bdfb4/raw/b7a21545e549d28cc8b0dd3875887aea033b4b88/docker-compose.yml
+```
+
+Update the `docker-compose.yml` file you have just downloaded:
+change the backend -> volumes path to the absolute path of your `obj` directory.
 ```
 version: '2'
 services:
@@ -22,7 +28,7 @@ services:
     ports:
     - "8100:80"
     volumes:
-    - /path/to/your/obj:/obj
+    - /path/to/your/obj:/obj    <--------- UPDATE
 ```
 
 ### Adding signatures
